@@ -1,12 +1,17 @@
-# BATMANZ GitHub Pages
+# BATMANZ — GitHub Pages
 
-## Upload and publish
-1. Upload all files and folders in this directory to the root of the `THANHPEW22/BATMANZ` repository (not the ZIP itself).
-2. Commit them to the `main` branch.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. Wait for the Pages deployment and open `https://thanhpew22.github.io/BATMANZ/`.
+Repository: `THANHPEW22/BATMANZ` (branch `main`). This site is prepared for the custom domain `batmanz.store`.
 
-The internal URLs are configured for the repository path `/BATMANZ/`. Product photographs are loaded from the public STORE repository and some existing TikTok image CDN URLs.
+## DNS
+- `A` host `@` → `185.199.108.153`
+- `A` host `@` → `185.199.109.153`
+- `A` host `@` → `185.199.110.153`
+- `A` host `@` → `185.199.111.153`
+- `CNAME` host `www` → `THANHPEW22.github.io`
 
-This is a static catalogue. It does not provide live inventory, cart processing, payment, or order management.
+Preserve unrelated mail and verification records. The `CNAME` file in this repository sets `batmanz.store` as the Pages domain.
+
+## Publish
+In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save. After the deployment finishes, verify `https://batmanz.store/`, then enable **Enforce HTTPS** if available.
+
+The static catalogue contains 4 collections and 106 product pages. Images load from the referenced public image sources. Cart, payment, inventory sync, and order administration require a commerce backend.
