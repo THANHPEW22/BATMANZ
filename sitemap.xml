@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://batmanz.store/</loc></url>
-  <url><loc>https://batmanz.store/collections/men-jackets/</loc></url>
   <url><loc>https://batmanz.store/collections/new-arrivals/</loc></url>
   <url><loc>https://batmanz.store/collections/sets/</loc></url>
   <url><loc>https://batmanz.store/collections/shoes/</loc></url>
   <url><loc>https://batmanz.store/collections/unisex/</loc></url>
   <url><loc>https://batmanz.store/collections/watches/</loc></url>
-  <url><loc>https://batmanz.store/collections/women-jackets/</loc></url>
   <url><loc>https://batmanz.store/products/godmother-kjean/</loc></url>
   <url><loc>https://batmanz.store/products/godmother-puffer/</loc></url>
   <url><loc>https://batmanz.store/products/halley-w21/</loc></url>
@@ -128,4 +126,5 @@
   <url><loc>https://batmanz.store/products/watch-1738900247642211399/</loc></url>
   <url><loc>https://batmanz.store/products/watch-1738966876958655961/</loc></url>
   <url><loc>https://batmanz.store/products/watch-1739097505186678694/</loc></url>
+  <url><loc>https://batmanz.store/collections/unisex-jackets/</loc></url>
 </urlset>
