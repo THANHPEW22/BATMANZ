@@ -1,0 +1,27 @@
+.top .store-actions{display:flex;align-items:center;gap:16px}
+.store-instagram{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;text-decoration:none;color:inherit;gap:9px}
+.store-instagram svg{width:21px;height:21px;flex:none}
+.top .store-instagram:hover{color:#d5ff81}
+footer .store-instagram{color:#17201d;display:flex;width:fit-content;font-size:15px;font-weight:600}
+footer .store-instagram:hover{text-decoration:underline}
+footer .store-footer-head,.store-footer-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px}
+footer .store-footer-head{justify-content:space-between}
+.store-footer-links a,.more-styles a,.shop-links a{color:#263931;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#a0aaa6}
+.store-footer-links a:hover,.more-styles a:hover,.shop-links a:hover{text-decoration-color:currentColor}
+.more-styles{margin-top:32px;padding-top:18px;border-top:1px solid #e4e7e5}
+.more-styles h2{margin:0 0 12px;font-size:18px}
+.more-styles ul,.shop-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0;padding:0;list-style:none;font-size:15px}
+.shop-intro{max-width:860px;word-break:keep-all;line-height:1.8}
+.crumb{overflow-wrap:anywhere}
+@media(max-width:1000px){
+ .top{gap:12px}.top .store-actions{gap:6px;flex-shrink:0}.top nav{gap:14px}
+}
+@media(max-width:760px){
+ .top{gap:6px}
+ .top .store-actions{position:absolute;top:12px;right:12px}
+ .top .store-instagram{min-width:44px;min-height:44px}
+ .top nav{gap:14px}
+ .shop-intro{font-size:15px}
+ .more-styles ul{display:grid}
+ footer .store-footer-head{gap:4px 12px}
+}
