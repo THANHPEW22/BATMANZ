@@ -25,3 +25,4 @@ footer .store-footer-head{justify-content:space-between}
  .more-styles ul{display:grid}
  footer .store-footer-head{gap:4px 12px}
 }
+.instagram-order{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:48px;margin:0 0 20px;background:#17201d;color:#fff;text-align:center;font-weight:700;border-radius:4px}.instagram-order:hover{background:#34423b}.instagram-order:focus-visible{outline:3px solid #778a80;outline-offset:3px}.instagram-order svg{flex:none}
